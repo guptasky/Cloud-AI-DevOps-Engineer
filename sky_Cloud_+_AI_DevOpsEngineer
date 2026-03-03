@@ -1,0 +1,101 @@
+🛣️ Cloud + AI DevOps Engineer Roadmap (2026)
+🔹 Phase 1: Strong Cloud Foundation (1–2 Months)
+🎯 Goal: Master AWS Core Services
+
+Learn:
+
+EC2
+
+S3
+
+IAM
+
+VPC
+
+RDS
+
+CloudWatch
+
+Load Balancer
+
+Auto Scaling
+
+👉 Certification:
+
+AWS Certified Solutions Architect – Associate
+
+Why?
+Because every DevOps + AI deployment runs on these services.
+
+🔹 Phase 2: Advanced DevOps on AWS (2–3 Months)
+🎯 Goal: Become AWS DevOps Expert
+
+Learn:
+
+CI/CD using CodePipeline
+
+Infrastructure as Code (Terraform / CloudFormation)
+
+EKS (Kubernetes on AWS)
+
+ECS + Fargate
+
+Monitoring & Logging
+
+Security Best Practices
+
+👉 Certification:
+
+AWS Certified DevOps Engineer – Professional
+
+Now you are a strong Cloud DevOps Engineer 💪
+
+🔹 Phase 3: Learn AI Fundamentals (1 Month)
+🎯 Goal: Understand AI/ML Concepts
+
+Learn:
+
+Machine Learning basics
+
+Supervised vs Unsupervised
+
+LLM basics
+
+Prompt Engineering
+
+Responsible AI
+
+👉 Certification:
+
+AWS Certified AI Practitioner
+
+This builds your AI base.
+
+🔹 Phase 4: MLOps + Generative AI (Advanced Level) (2 Months)
+🎯 Goal: Combine AI with DevOps
+
+Learn:
+
+Deploy ML models with CI/CD
+
+SageMaker model training + deployment
+
+Model versioning
+
+RAG architecture
+
+Bedrock integration
+
+Automating AI pipelines
+
+Important AWS Services:
+
+Amazon SageMaker
+
+Amazon Bedrock
+
+Amazon ECR
+
+EKS for model deployment
+
+Now you are officially in AI + DevOps (MLOps) 🚀
